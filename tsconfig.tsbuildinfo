@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/companylogos.tsx","./src/components/festivebackground.tsx","./src/components/photopreviewgrid.tsx","./src/components/sessiongallery.tsx","./src/components/successmodal.tsx","./src/services/driveapi.ts"],"version":"5.9.3"}
